@@ -1,0 +1,56 @@
+E:/Proyectos CSharp/sistema_colegio/bin/Debug/net8.0/sistema_colegio.exe
+E:/Proyectos CSharp/sistema_colegio/bin/Debug/net8.0/sistema_colegio.deps.json
+E:/Proyectos CSharp/sistema_colegio/bin/Debug/net8.0/sistema_colegio.runtimeconfig.json
+E:/Proyectos CSharp/sistema_colegio/bin/Debug/net8.0/sistema_colegio.dll
+E:/Proyectos CSharp/sistema_colegio/bin/Debug/net8.0/sistema_colegio.pdb
+E:/Proyectos CSharp/sistema_colegio/obj/Debug/net8.0/sistema_colegio.GeneratedMSBuildEditorConfig.editorconfig
+E:/Proyectos CSharp/sistema_colegio/obj/Debug/net8.0/sistema_colegio.AssemblyInfoInputs.cache
+E:/Proyectos CSharp/sistema_colegio/obj/Debug/net8.0/sistema_colegio.AssemblyInfo.cs
+E:/Proyectos CSharp/sistema_colegio/obj/Debug/net8.0/sistema_colegio.csproj.CoreCompileInputs.cache
+E:/Proyectos CSharp/sistema_colegio/obj/Debug/net8.0/sistema_colegio.dll
+E:/Proyectos CSharp/sistema_colegio/obj/Debug/net8.0/refint/sistema_colegio.dll
+E:/Proyectos CSharp/sistema_colegio/obj/Debug/net8.0/sistema_colegio.pdb
+E:/Proyectos CSharp/sistema_colegio/obj/Debug/net8.0/sistema_colegio.genruntimeconfig.cache
+E:/Proyectos CSharp/sistema_colegio/obj/Debug/net8.0/ref/sistema_colegio.dll
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/bin/Debug/net8.0/sistema_colegio
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/bin/Debug/net8.0/sistema_colegio.deps.json
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/bin/Debug/net8.0/sistema_colegio.runtimeconfig.json
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/bin/Debug/net8.0/sistema_colegio.dll
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/bin/Debug/net8.0/sistema_colegio.pdb
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/obj/Debug/net8.0/sistema_colegio.GeneratedMSBuildEditorConfig.editorconfig
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/obj/Debug/net8.0/sistema_colegio.AssemblyInfoInputs.cache
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/obj/Debug/net8.0/sistema_colegio.AssemblyInfo.cs
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/obj/Debug/net8.0/sistema_colegio.csproj.CoreCompileInputs.cache
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/obj/Debug/net8.0/sistema_colegio.dll
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/obj/Debug/net8.0/refint/sistema_colegio.dll
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/obj/Debug/net8.0/sistema_colegio.pdb
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/obj/Debug/net8.0/sistema_colegio.genruntimeconfig.cache
+/home/valencia/Documentos/Programacion 2/Recursos de clase/sistema_colegio/obj/Debug/net8.0/ref/sistema_colegio.dll
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/bin/Debug/net8.0/sistema_colegio
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/bin/Debug/net8.0/sistema_colegio.deps.json
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/bin/Debug/net8.0/sistema_colegio.runtimeconfig.json
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/bin/Debug/net8.0/sistema_colegio.dll
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/bin/Debug/net8.0/sistema_colegio.pdb
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/obj/Debug/net8.0/sistema_colegio.GeneratedMSBuildEditorConfig.editorconfig
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/obj/Debug/net8.0/sistema_colegio.AssemblyInfoInputs.cache
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/obj/Debug/net8.0/sistema_colegio.AssemblyInfo.cs
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/obj/Debug/net8.0/sistema_colegio.csproj.CoreCompileInputs.cache
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/obj/Debug/net8.0/sistema_colegio.dll
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/obj/Debug/net8.0/refint/sistema_colegio.dll
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/obj/Debug/net8.0/sistema_colegio.pdb
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/obj/Debug/net8.0/sistema_colegio.genruntimeconfig.cache
+/home/valencia/Documentos/Proyecto 1 de programacion/BASE/obj/Debug/net8.0/ref/sistema_colegio.dll
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\bin\Debug\net8.0\sistema_colegio.exe
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\bin\Debug\net8.0\sistema_colegio.deps.json
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\bin\Debug\net8.0\sistema_colegio.runtimeconfig.json
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\bin\Debug\net8.0\sistema_colegio.dll
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\bin\Debug\net8.0\sistema_colegio.pdb
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\obj\Debug\net8.0\sistema_colegio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\obj\Debug\net8.0\sistema_colegio.AssemblyInfoInputs.cache
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\obj\Debug\net8.0\sistema_colegio.AssemblyInfo.cs
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\obj\Debug\net8.0\sistema_colegio.csproj.CoreCompileInputs.cache
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\obj\Debug\net8.0\sistema_colegio.dll
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\obj\Debug\net8.0\refint\sistema_colegio.dll
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\obj\Debug\net8.0\sistema_colegio.pdb
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\obj\Debug\net8.0\sistema_colegio.genruntimeconfig.cache
+C:\Users\juand\OneDrive\Documentos\Programacion 2\Trabajo-programacion-2-main\Trabajo-programacion-2-main\obj\Debug\net8.0\ref\sistema_colegio.dll

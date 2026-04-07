@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "sistema_colegio/1.0.0": {
+        "runtime": {
+          "sistema_colegio.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "sistema_colegio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
